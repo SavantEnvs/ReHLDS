@@ -1,0 +1,9 @@
+project: savantenvs/ReHLDS
+target: fuzz_engine_info
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_engine_info/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_engine_info
+    libfuzzer: true
+    timeout: 30
